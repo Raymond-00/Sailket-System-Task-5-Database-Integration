@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://localhost:3000/users/
+description: ""
+url: http://localhost:3000/users/18
+method: GET
+body:
+  type: json
+  content: ""
+order: 1000
